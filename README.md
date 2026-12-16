@@ -1,5 +1,7 @@
 # ran-licence-bench
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305404.svg)](https://doi.org/10.5281/zenodo.25305404)
+
 A replay benchmark for **licensing AI agents that change live networks**.
 
 An operator lets an agent earn autonomy from its record: at **Learner** its proposals are scored but never applied, at
@@ -89,4 +91,4 @@ The code is released under the Apache License 2.0 (see `LICENSE`). The data keep
 
 ## Citation
 
-See `CITATION.cff`.
+B. Murugesan, *ran-licence-bench: a replay benchmark for licensing AI agents that change live networks*, v0.1.0, 2026, doi:10.5281/zenodo.25305404. See also `CITATION.cff`.

@@ -6,6 +6,9 @@ authors:
     given-names: Balasubramani
     orcid: "https://orcid.org/0009-0004-4588-1478"
 version: 0.1.0
+doi: 10.5281/zenodo.25305404
+date-released: 2026-12-16
+repository-code: "https://github.com/BalaM-10/ran-licence-bench"
 license: Apache-2.0
 references:
   - type: dataset
