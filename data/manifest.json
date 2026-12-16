@@ -1,0 +1,41 @@
+{
+ "source": "Performance Management Counters from Live 5G, 4G and 2G Radio Access Network (Dataset_03)",
+ "authors": "Peter Lehoczky, Matus Turcsany, Laura Krajcovicova, Filip Zatroch, Marcel Kajan, Marek Galinski",
+ "doi": "10.5281/zenodo.17815388",
+ "article": "10.1038/s41597-026-07723-0",
+ "licence": "CC BY 4.0",
+ "operator_note": "Live commercial network in Slovakia (raw data from CETIN Networks); identifiers anonymised by the publisher.",
+ "changes": "Four layers that share a sector were kept, columns reduced and values stored as 16-bit numbers. No values were altered.",
+ "layers": {
+  "lte800": {
+   "bandwidth_mhz": 10
+  },
+  "lte1800": {
+   "bandwidth_mhz": 20
+  },
+  "nr2100": {
+   "bandwidth_mhz": 20
+  },
+  "nr3500": {
+   "bandwidth_mhz": 100
+  }
+ },
+ "t0": "2025-08-31 23:45:00",
+ "step_minutes": 15,
+ "intervals": 7968,
+ "sectors": 294,
+ "sites": 101,
+ "groups": {
+  "0": 27,
+  "1": 16,
+  "2": 36,
+  "3": 21,
+  "4": 26,
+  "5": 33,
+  "6": 43,
+  "7": 36,
+  "8": 16,
+  "9": 40
+ },
+ "npz_sha256": "7fdc5fa38af772378e2c268bd2725952fb1b5a2e3531fb004e5a230a54c73d1a"
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it and the data set it is built on."
+title: "ran-licence-bench: a replay benchmark for licensing AI agents that change live networks"
+authors:
+  - family-names: Murugesan
+    given-names: Balasubramani
+    orcid: "https://orcid.org/0009-0004-4588-1478"
+version: 0.1.0
+license: Apache-2.0
+references:
+  - type: dataset
+    title: "Performance Management Counters from Live 5G, 4G and 2G Radio Access Network (Dataset_03)"
+    authors:
+      - family-names: Lehoczky
+        given-names: Peter
+      - family-names: Turcsany
+        given-names: Matus
+      - family-names: Krajcovicova
+        given-names: Laura
+      - family-names: Zatroch
+        given-names: Filip
+      - family-names: Kajan
+        given-names: Marcel
+      - family-names: Galinski
+        given-names: Marek
+    doi: 10.5281/zenodo.17815388
+    license: CC-BY-4.0
